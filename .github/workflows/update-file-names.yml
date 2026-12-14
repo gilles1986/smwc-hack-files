@@ -1,0 +1,45 @@
+name: Update file names
+
+# 04:41 UTC: off the hour, because everybody schedules on the hour and GitHub
+# queues those runs. Scheduled workflows on a public repository are switched
+# off after 60 days without repository activity; a day with a new hack commits
+# and counts as activity.
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Two runs would race over the commit.
+concurrency:
+  group: file-names
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - run: python -m unittest discover -s tests
+
+      - name: Read the new zips
+        run: python tools/build_file_names.py
+
+      - name: Commit the change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache file_names.json manifest.json
+          if git diff --cached --quiet; then
+            echo "nothing new"
+          else
+            git commit -m "file names: $(date -u +%Y-%m-%d)"
+            git push
+          fi
