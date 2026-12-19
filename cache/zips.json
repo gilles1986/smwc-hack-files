@@ -8448,14 +8448,6 @@
 "Mario's Grand Adventure Delta Island"
 ]
 },
-"https://dl.smwcentral.net/27829/Anita%20Kaizo%20Land%20V1.1.zip": {
-"crc": [
-"c8f5b1f0"
-],
-"names": [
-"Anita Kaizo Land V1.1"
-]
-},
 "https://dl.smwcentral.net/27833/horses1.2.zip": {
 "crc": [
 "565d5f59"
@@ -19615,6 +19607,16 @@
 ],
 "names": [
 "star world 3"
+]
+},
+"https://dl.smwcentral.net/44149/Anita_Bananita.zip": {
+"crc": [
+"3bbb9e72",
+"7b1e7060"
+],
+"names": [
+"Anita Kaizo Land v2",
+"Anita Kaizo Land v2 (DaisySprite)"
 ]
 },
 "https://dl.smwcentral.net/4959/Kaos%20Islands.zip": {
