@@ -19313,14 +19313,6 @@
 "Expedition"
 ]
 },
-"https://dl.smwcentral.net/43551/The%20Artifacts%20of%20Marvelous%20Birds.zip": {
-"crc": [
-"b085b58e"
-],
-"names": [
-"The Artifacts of Marvelous Birds"
-]
-},
 "https://dl.smwcentral.net/43566/Makers%20Mark%20.zip": {
 "crc": [
 "008d59ce"
@@ -19617,6 +19609,22 @@
 "names": [
 "Anita Kaizo Land v2",
 "Anita Kaizo Land v2 (DaisySprite)"
+]
+},
+"https://dl.smwcentral.net/44301/NinjiBurstV6.zip": {
+"crc": [
+"791d3680"
+],
+"names": [
+"NINJIBURSTV6"
+]
+},
+"https://dl.smwcentral.net/44302/Omerta.zip": {
+"crc": [
+"039f1fe3"
+],
+"names": [
+"Omerta"
 ]
 },
 "https://dl.smwcentral.net/4959/Kaos%20Islands.zip": {
