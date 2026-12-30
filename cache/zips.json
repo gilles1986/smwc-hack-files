@@ -19185,14 +19185,6 @@
 "Dusty Shells 2 - 1.1"
 ]
 },
-"https://dl.smwcentral.net/43463/Tarot.zip": {
-"crc": [
-"69d37051"
-],
-"names": [
-"Tarot_v1.01"
-]
-},
 "https://dl.smwcentral.net/43465/Smoked%20Fish%20and%20Cabbage%204%20v1.1.zip": {
 "crc": [
 "f858236a"
@@ -19625,6 +19617,22 @@
 ],
 "names": [
 "Omerta"
+]
+},
+"https://dl.smwcentral.net/44305/Jono%20Hack%201.0.0.zip": {
+"crc": [
+"e6832ffc"
+],
+"names": [
+"Jono Hack 1.0.0"
+]
+},
+"https://dl.smwcentral.net/44309/KawaiiShell.zip": {
+"crc": [
+"7a4aead9"
+],
+"names": [
+"KawaiiShell"
 ]
 },
 "https://dl.smwcentral.net/4959/Kaos%20Islands.zip": {
