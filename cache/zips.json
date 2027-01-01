@@ -19273,14 +19273,6 @@
 "Truc_Bidule"
 ]
 },
-"https://dl.smwcentral.net/43537/Midsummer%201.0.zip": {
-"crc": [
-"98415374"
-],
-"names": [
-"Midsummer"
-]
-},
 "https://dl.smwcentral.net/43538/PSG%201.1%20Release.zip": {
 "crc": [
 "23f0d35e"
@@ -19627,12 +19619,28 @@
 "KawaiiShell"
 ]
 },
-"https://dl.smwcentral.net/44315/O%20Piru%20Desaparecido%20%28demo%202026-12-29%29.zip": {
+"https://dl.smwcentral.net/44315/O%20Piru%20Desaparecido%20%28demo%203%2C%202026-12-31%29.zip": {
 "crc": [
-"986a7aaa"
+"524f9fb6"
 ],
 "names": [
 "O Piru Desaparecido"
+]
+},
+"https://dl.smwcentral.net/44319/Further%20Beyond.zip": {
+"crc": [
+"1f81e92e"
+],
+"names": [
+"Further Beyond"
+]
+},
+"https://dl.smwcentral.net/44320/The%20Artifacts%20of%20Marvelous%20Birds.zip": {
+"crc": [
+"5d695e20"
+],
+"names": [
+"The Artifacts of Marvelous Birds"
 ]
 },
 "https://dl.smwcentral.net/4959/Kaos%20Islands.zip": {
